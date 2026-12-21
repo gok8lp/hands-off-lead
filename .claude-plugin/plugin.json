@@ -1,0 +1,18 @@
+{
+  "name": "hands-off-lead",
+  "version": "0.1.0",
+  "description": "Stops your lead agent from quietly doing the work it was told to delegate.",
+  "author": {
+    "name": "Gökalp Göksu",
+    "url": "https://github.com/gok8lp"
+  },
+  "homepage": "https://github.com/gok8lp/hands-off-lead",
+  "repository": "https://github.com/gok8lp/hands-off-lead",
+  "license": "MIT",
+  "keywords": [
+    "orchestration",
+    "subagents",
+    "hooks",
+    "claude-code"
+  ]
+}

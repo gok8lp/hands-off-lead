@@ -1,0 +1,14 @@
+{
+  "name": "hands-off-lead",
+  "description": "Stops your lead agent from quietly doing the work it was told to delegate.",
+  "owner": {
+    "name": "Gökalp Göksu"
+  },
+  "plugins": [
+    {
+      "name": "hands-off-lead",
+      "source": "./",
+      "description": "Stops your lead agent from quietly doing the work it was told to delegate."
+    }
+  ]
+}
