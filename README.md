@@ -79,7 +79,7 @@ For one project only, use the same folder name inside the project. Folder names 
 }
 ```
 
-For many parallel command line agents, [agent-crew-skills](https://github.com/gok8lp/agent-crew-skills) has a process supervisor.
+For many parallel command line agents, [alkaid](https://github.com/gok8lp/alkaid) has a process supervisor.
 
 ## Tests
 
@@ -89,8 +89,8 @@ python3 -m unittest discover -s tests
 
 ## Related
 
-- [agent-crew-skills](https://github.com/gok8lp/agent-crew-skills): five Turkish skills for running several agents as a team
-- [ai-workspace-kit](https://github.com/gok8lp/ai-workspace-kit): a complete setup with memory, skills and hooks
+- [alkaid](https://github.com/gok8lp/alkaid): five Turkish skills for running several agents as a team
+- [dubhe](https://github.com/gok8lp/dubhe): a complete setup with memory, skills and hooks
 
 ## License
 
